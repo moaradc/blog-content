@@ -88,7 +88,7 @@ content:
         type: select
         list: true
         options:
-          values: [技术, 闲谈, 说说, 生活, 杂项, Demo]
+          values: [说说, 生活, 闲谈, 创作, 技术, 云盘, 归档, Demo, 杂项]
 
       - name: tags
         label: 标签
