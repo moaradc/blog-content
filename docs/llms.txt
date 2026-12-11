@@ -12,7 +12,6 @@
 - [文章 sitemap](https://blog.945426.xyz/sitemap.xml): 全部文章 URL
 ## 博客文章
 
-- [测试](https://blog.945426.xyz/posts/test000): 2026-09-27
 - [123云盘会员权益留档](https://blog.945426.xyz/posts/123YunPan_EquityContrast_VIP_Archive): 2026-11-25 — 本文留档「123云盘」会员权益对比与官方公告。
 - [图表复杂度压力测试矩阵](https://blog.945426.xyz/posts/test003): 2026-10-09 — 各类 mermaid 图表在不同信息复杂程度（简单/中等/超复杂）下的显示效果压力测试矩阵：甘特长周期、宽流程图、多方时序、长名字标签等边界场景。
 - [123云盘"公摊网盘"事件调研](https://blog.945426.xyz/posts/test002): 2026-10-08 — 9月24日双空间公告、大众舆论导向与独立判断
