@@ -1,19 +1,20 @@
 ---
 title: 123云盘会员权益留档
 date: 2026-11-25 21:31
-last_modified: 2026-12-01 22:47
+last_modified: 2026-12-12 19:01
 author: moara
 category: ["云盘"]
 tags: ["123云盘", "云盘"]
 desc: 本文留档「123云盘」会员权益对比与官方公告。
 ---
+
 本文留档「123云盘」会员权益对比与官方公告，内容来源于官方[商品中心](https://yun.123pan.cn/member)、[新权益体系对比图](https://yun.123pan.cn/equityContrast?productKey=package)、[旧权益体系对比图](https://yun.123pan.cn/equityContrast?productKey=vip)以及[官方公告中心](https://www.123pan.com/Notice/)原文，以供备查。
 
 ## 2026-12-11 15:23:18
 
 旧权益体系：
 
-> 与 2026-11-30 19:09:15 记录的区别：免费用户 | 批量上传 1000个 → ✕；表末“自2026-11-04起”裸文本完善
+> 与 2026-11-30 19:09:15 记录的区别：表末“自2026-11-04起”裸文本完善
 
 | 权益 | VIP | SVIP | 长期VIP | 免费用户 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -23,7 +24,7 @@ desc: 本文留档「123云盘」会员权益对比与官方公告。
 | 分享下载流量包 | 10GB/月 | 100GB/月 | 10GB/月 | ✕ |
 | 上传下载速度 | ⚡极速 | ⚡极速 | ⚡极速 | ⚡极速 |
 | 单次转存 | 100万个 | 100万个 | 100万个 | 1000个 |
-| 回收站有效期 | 100天 | 100天 | 100天  | ✕ |
+| 回收站有效期 | 100天 | 100天 | 100天 | ✕ |
 | 批量上传 | 客户端不限制 | 客户端不限制 | 客户端不限制 | ✕ |
 | 单文件上传上限 | 123GB | 123GB | 1TB | 30GB |
 | 自用下载流量 | 不限制 | 不限制 | 不限制 | ✕ |
@@ -47,9 +48,9 @@ desc: 本文留档「123云盘」会员权益对比与官方公告。
 2.自2026-12-01起，免费用户均不再默认获得每月自用下载流量，您可前往APP端观看广告获取自用下载流量。
 3.每日02:00至9:00，所有用户下载本人首传至云盘的文件均不限速、不限量，且不消耗自用下载流量。
 
-::folding{title="原始截图"}
+:::folding{title="原始截图"}
 
-![Screenshot](https://raw-posts.945426.xyz/img/123yunpan_equity_contrast_light_vip_20261211_152318.png)
+![Screenshot](https://moaradc.github.io/img/123yunpan_equity_contrast_light_vip_20261211_152318.png)
 
 :::
 
@@ -92,7 +93,7 @@ desc: 本文留档「123云盘」会员权益对比与官方公告。
 
 :::folding{title="原始截图"}
 
-![Screenshot](https://raw-posts.945426.xyz/img/123yunpan_vip_equity_contrast_light_v2_20261210_161957.png)
+![Screenshot](https://moaradc.github.io/img/123yunpan_vip_equity_contrast_light_v2_20261210_161957.png)
 
 :::
 
@@ -109,8 +110,7 @@ desc: 本文留档「123云盘」会员权益对比与官方公告。
 
 每天闲时（指平台网络流量低谷期时段，当前为自02:00起至09:00前），所有用户从自己的云盘取回本人首次上传的文件，均不限速、不限量，不扣减自用下载流量。其他时段下载此类文件，按现有自用下载流量规则执行。
 
-![123云盘网络流量分时图](https://raw-posts.945426.xyz/img/123yunpan_mmexport1796862186141.png)
-（123云盘网络流量分时图）
+![123云盘网络流量分时图](https://moaradc.github.io/img/123yunpan_mmexport1796862186141.png)（123云盘网络流量分时图）
 
 闲时免费权益仅适用于云盘内文件下载。在线播放、预览、从分享页下载，以及下载从他人分享中转存的文件，均按原有规则执行。多选文件或下载文件夹时，仅需为其中不符合免费条件的文件使用自用下载流量；如额度不足，页面会提示还需补充的流量。
 
@@ -120,7 +120,7 @@ desc: 本文留档「123云盘」会员权益对比与官方公告。
 
 每月赠送额度当月有效，未用完的部分月底清零。首传流量用完后，需购买套餐或文件首传流量包补充额度，才能继续上传需要消耗首传流量的文件。
 
-商品中心支持按需单独选购或组合购买套餐，现有会员商品最迟将于2027年1月1日00:00停止新购。
+[商品中心](https://yun.123pan.cn/member)支持按需单独选购或组合购买套餐，现有会员商品最迟将于2027年1月1日00:00停止新购。
 
 如有疑问，欢迎通过官方在线客服联系我们，或发送邮件至 service@123pan.com 。感谢您对123云盘的支持！
 
@@ -166,7 +166,7 @@ desc: 本文留档「123云盘」会员权益对比与官方公告。
 
 :::folding{title="原始截图"}
 
-![Screenshot](https://raw-posts.945426.xyz/img/123yunpan_vip_equity_contrast_light_v2_20261201_183216.png)
+![Screenshot](https://moaradc.github.io/img/123yunpan_vip_equity_contrast_light_v2_20261201_183216.png)
 
 :::
 
@@ -374,7 +374,7 @@ HTTPS请求（绑定自有域名并开启HTTPS，让分享更可信）[+HTTPS请
 
 ## 2026-11-30 19:09:15
 
-> 与 2026-11-25 20:20:30 记录的区别：长期 VIP | 单文件上传上限 123 GB 修正为 1TB；免费用户 | 设备登录数 3 台 → 1 台；免费用户 | 单次转存 4000个 → 1000个；免费用户 | 回收站有效期 30天 → ✕
+> 与 2026-11-25 20:20:30 记录的区别：长期 VIP | 单文件上传上限 123 GB 修正为 1TB；免费用户 | 设备登录数 3 台 → 1 台；免费用户 | 单次转存 4000个 → 1000个；免费用户 | 回收站有效期 30天 → ✕；免费用户 | 批量上传 1000个 → ✕
 
 | 权益 | VIP | SVIP | 长期VIP | 免费用户 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -385,7 +385,7 @@ HTTPS请求（绑定自有域名并开启HTTPS，让分享更可信）[+HTTPS请
 | 上传下载速度 | ⚡极速 | ⚡极速 | ⚡极速 | ⚡极速 |
 | 单次转存 | 100万个 | 100万个 | 100万个 | 1000个 |
 | 回收站有效期 | 100天 | 100天 | 100天 | ✕ |
-| 批量上传 | 客户端不限制 | 客户端不限制 | 客户端不限制 | 1000个 |
+| 批量上传 | 客户端不限制 | 客户端不限制 | 客户端不限制 | ✕ |
 | 单文件上传上限 | 123GB | 123GB | 1TB | 30GB |
 | 自用下载流量 | 不限制 | 不限制 | 不限制 | ✕ |
 | APP原画质点播 | ✔ | ✔ | ✔ | ✕ |
@@ -410,7 +410,7 @@ HTTPS请求（绑定自有域名并开启HTTPS，让分享更可信）[+HTTPS请
 
 :::folding{title="原始截图"}
 
-![Screenshot](https://raw-posts.945426.xyz/img/123yunpan_equity_contrast_light_vip_20261130_190915.png)
+![Screenshot](https://moaradc.github.io/img/123yunpan_equity_contrast_light_vip_20261130_190915.png)
 
 :::
 
@@ -464,7 +464,7 @@ HTTPS请求（绑定自有域名并开启HTTPS，让分享更可信）[+HTTPS请
 
 :::folding{title="原始截图"}
 
-![Screenshot](https://raw-posts.945426.xyz/img/123yunpan_Screenshot_20261125_202026.jpg)
+![Screenshot](https://moaradc.github.io/img/123yunpan_Screenshot_20261125_202026.jpg)
 
 :::
 
@@ -524,6 +524,6 @@ HTTPS请求（绑定自有域名并开启HTTPS，让分享更可信）[+HTTPS请
 
 :::folding{title="原始截图"}
 
-![Screenshot](https://raw-posts.945426.xyz/img/123yunpan_Screenshot_20261116_111342.jpg)
+![Screenshot](https://moaradc.github.io/img/123yunpan_Screenshot_20261116_111342.jpg)
 
 :::
