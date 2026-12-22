@@ -1,7 +1,7 @@
 ---
 title: Markdown 组件语法全览
 date: 2026-10-03 08:20
-last_modified: 2026-11-25 20:30
+last_modified: 2026-12-22 21:05
 author: moara
 category: ["Demo"]
 tags: ["Demo", "Markdown"]
@@ -1424,3 +1424,145 @@ body { margin: 0; }
 
 [+flow]:
   点击左侧文件 → 右侧面板切换 → 顶栏路径与复制按钮同步。
+
+## 25. moara-md v1.3.1：##/### 标题级 notoc
+
+### 这条标题正常进入TOC目录
+
+### {notoc} 这条标题不会进入TOC目录
+
+```txt title="语法"
+## {notoc} 不进入TOC目录的二级标题
+### {notoc} 不进入TOC目录的三级标题
+```
+
+## 26. Echarts 图表
+
+Echarts 图表1：
+
+```echarts
+{
+  "title": {
+    "text": "一周访问量"
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": ["周一", "周二", "周三"]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "name": "访问量",
+      "type": "line",
+      "smooth": true,
+      "data": [120, 200, 150]
+    }
+  ]
+}
+```
+
+代码：
+
+```json title="echarts.json"
+{
+  "title": {
+    "text": "一周访问量"
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": ["周一", "周二", "周三"]
+  },
+  "yAxis": {
+    "type": "value"
+  },
+  "series": [
+    {
+      "name": "访问量",
+      "type": "line",
+      "smooth": true,
+      "data": [120, 200, 150]
+    }
+  ]
+}
+```
+
+Echarts 图表2：
+
+```echarts
+{
+  "title": {
+    "text": "两周访问量与转化趋势"
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "data": ["访问量", "下单量", "支付订单", "新增用户"]
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "第1周周一", "第1周周二", "第1周周三", "第1周周四",
+      "第1周周五", "第1周周六", "第1周周日",
+      "第2周周一", "第2周周二", "第2周周三", "第2周周四",
+      "第2周周五", "第2周周六", "第2周周日"
+    ],
+    "axisLabel": {
+      "interval": 0,
+      "rotate": 45
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "min": 0,
+    "max": 340,
+    "interval": 50
+  },
+  "series": [
+    {
+      "name": "访问量",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        120, 200, 150, 180, 260, 320, 290,
+        135, 210, 170, 195, 280, 340, 310
+      ]
+    },
+    {
+      "name": "下单量",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        40, 68, 52, 61, 95, 130, 112,
+        45, 72, 58, 66, 102, 140, 121
+      ]
+    },
+    {
+      "name": "支付订单",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        36, 60, 47, 55, 88, 120, 104,
+        40, 65, 52, 60, 94, 130, 112
+      ]
+    },
+    {
+      "name": "新增用户",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        18, 30, 22, 26, 41, 55, 48,
+        20, 32, 25, 28, 44, 60, 52
+      ]
+    }
+  ]
+}
+```
