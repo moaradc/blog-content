@@ -17,7 +17,8 @@
  *     标记固定为 "+"），支持多条关联定义与块级富文本；未定义引用保留原文
  *   ④ :::steps[标题] / :::steps{title start} 步骤流：有序列表转数字导轨，
  *     start 可改起始编号；格式不规范时原样降级为普通 Markdown
- */
+  * v1.3.1：##/### 标题级 notoc：TOC目录跳过收录。语法为“##/### {notoc} 标题”
+  */
 (function (global, factory) {
     if (typeof module === 'object' && typeof module.exports === 'object') {
         module.exports = factory();
@@ -27,7 +28,7 @@
 })(typeof window !== 'undefined' ? window : this, function () {
     'use strict';
 
-    var VERSION = '1.3.0';
+    var VERSION = '1.3.1';
 
     /* 基础工具 */
 
@@ -1428,6 +1429,18 @@
         });
     }
 
+    /* 标题级 notoc：源码阶段仅识别 ##/### 后首个标记 */
+    function transformHeadingNoToc(text, ctx) {
+        var token = '%%MD_NOTOC_' + makeNonce() + '%%';
+        var matched = false;
+        var out = text.replace(/^((?: {0,3}>[ \t]?)* {0,3}#{2,3}[ \t]+)\{notoc\}(?=[ \t]|$)/gm, function (whole, prefix) {
+            matched = true;
+            return prefix + token;
+        });
+        if (matched) ctx.noTocToken = token;
+        return out;
+    }
+
     /* 对外 API */
     /**
      * Markdown 正文前置变换
@@ -1442,6 +1455,7 @@
 
         text = text.replace(/\r\n?/g, '\n');
         text = extractCode(text, ctx);
+        text = transformHeadingNoToc(text, ctx);
         text = protectLegacyTags(text, ctx);
         text = extractMath(text, ctx);
         text = transformAdmonitions(text, opts);
@@ -1465,6 +1479,14 @@
     function postprocess(html, ctx, api) {
         api = api || {};
         var out = String(html);
+
+        /* marked 保留标题内联格式；此处只归还 data-notoc 并移除作者标记 */
+        if (ctx && ctx.noTocToken) {
+            var noTocRe = new RegExp('<h([23])([^>]*)>' + ctx.noTocToken + '[ \\t]*', 'g');
+            out = out.replace(noTocRe, function (whole, level, attrs) {
+                return '<h' + level + ' data-notoc' + attrs + '>';
+            });
+        }
 
         /* ⓪ 内容图片统一补 loading=lazy / decoding=async（幂等） */
         out = out.replace(/<img\b([^>]*)>/g, function (all, attrs) {
